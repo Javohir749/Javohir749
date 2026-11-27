@@ -1,4 +1,1 @@
-- 👋 Hi, I’m @Javohir749
-- 👀 I’m interested in hackering
-- 🌱 I’m currently learning python and c#
-- Subscribe mee!
+ego
